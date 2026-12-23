@@ -1,8 +1,15 @@
-# --- Confidentiality: patent filing pending. Nothing here goes public. ---
+# --- Confidentiality / Secrets ---
 .env
 .env.*
 secrets/
 *.key
+
+# --- AI Agent & Editor Artifacts ---
+.claude/
+.codex/
+.cursor/
+.gemini/
+skills-lock.json
 
 # --- Python ---
 .venv/
@@ -46,20 +53,28 @@ paper/*.fdb_latexmk
 paper/*.synctex.gz
 paper/*.pdf
 
+# --- Manuscript build outputs (sources & figures/*.pdf stay tracked on paper/* branches) ---
+paper-*/*.aux
+paper-*/*.bbl
+paper-*/*.blg
+paper-*/*.log
+paper-*/*.out
+paper-*/*.spl
+paper-*/*.fls
+paper-*/*.fdb_latexmk
+paper-*/*.synctex.gz
+paper-*/*.toc
+paper-*/*.lof
+paper-*/*.lot
+paper-*/*.pdf
+paper-*/figures-src/*.aux
+paper-*/figures-src/*.log
+paper-*/figures-src/*.pdf
+paper-*/submission/
+paper-*/*.zip
+paper-*/photos/
+
 # --- OS ---
 Thumbs.db
 desktop.ini
 .DS_Store
-
-# Elsevier submission package build outputs (figures/*.pdf stay tracked)
-paper-elsevier/*.aux
-paper-elsevier/*.bbl
-paper-elsevier/*.blg
-paper-elsevier/*.log
-paper-elsevier/*.out
-paper-elsevier/*.spl
-paper-elsevier/*.pdf
-paper-elsevier/submission/
-paper-elsevier/FGCS_submission.zip
-paper-elsevier/photos/
-paper-elsevier/ESWA_submission.zip

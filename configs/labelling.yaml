@@ -68,6 +68,10 @@ stages:
   # reruns use 9,216, the largest tested context that places it fully. The longest 8B prompt
   # in the rerun sample is 371 tokens, so every rerun still has its full 8,192-token budget.
   cap_8b: {select: cells, cells_file: results/processed/cap_reruns.csv, sizes: [8b], samples: [0], variant: cap8192, num_ctx: 9216, decoding: {think: {num_predict: 8192}, no_think: {num_predict: 8192}}}
+  # Full 8,192-token cap counterfactual (Reviewer 2 #2): rerun ALL 918 capped base generations.
+  # Harness automatically skips the 219 generations already recorded under variant=cap8192.
+  cap_full: {select: cells, cells_file: results/processed/cap_reruns_full.csv, sizes: [0.6b, 1.7b, 4b], samples: [0], variant: cap8192, num_ctx: 10240, decoding: {think: {num_predict: 8192}, no_think: {num_predict: 8192}}}
+  cap_8b_full: {select: cells, cells_file: results/processed/cap_reruns_full.csv, sizes: [8b], samples: [0], variant: cap8192, num_ctx: 9216, decoding: {think: {num_predict: 8192}, no_think: {num_predict: 8192}}}
   # Energy reruns (protocol 13.7): generations whose energy was excluded because the machine
   # was on battery or telemetry stalled, run again on mains power with their original seeds.
   # Only their energy and wall time are used; their correctness labels stay from the first run.

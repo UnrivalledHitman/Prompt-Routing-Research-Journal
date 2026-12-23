@@ -1,0 +1,58 @@
+{
+  "driver": "621.47",
+  "utc": "2026-12-15T07:22:13.264261+00:00",
+  "cells": [
+    {
+      "size": "0.6b",
+      "mode": "no_think",
+      "n_prompts": 20,
+      "j_per_token_old_616": 0.26351922072535794,
+      "j_per_token_new_621": 0.19925938730265907,
+      "ratio_new_over_old": 0.7561474519929952,
+      "old_tokens": 2190.0,
+      "new_tokens": 2830,
+      "baseline_w_new": 5.217425,
+      "board_j": 650.6671724949562,
+      "dyn_j": 563.9040660665252
+    },
+    {
+      "size": "0.6b",
+      "mode": "think",
+      "n_prompts": 20,
+      "j_per_token_old_616": 0.2856550081078343,
+      "j_per_token_new_621": 0.2399407599433042,
+      "ratio_new_over_old": 0.8399669291032592,
+      "old_tokens": 25960.0,
+      "new_tokens": 24243,
+      "baseline_w_new": 5.217425,
+      "board_j": 6316.880206688737,
+      "dyn_j": 5816.883843305523
+    },
+    {
+      "size": "8b",
+      "mode": "no_think",
+      "n_prompts": 20,
+      "j_per_token_old_616": 1.717883273345711,
+      "j_per_token_new_621": 1.3284492517575555,
+      "ratio_new_over_old": 0.7733058889212522,
+      "old_tokens": 2247.0,
+      "new_tokens": 3937,
+      "baseline_w_new": 7.85062,
+      "board_j": 6004.084342688844,
+      "dyn_j": 5230.104704169496
+    },
+    {
+      "size": "8b",
+      "mode": "think",
+      "n_prompts": 20,
+      "j_per_token_old_616": 1.5993938271262356,
+      "j_per_token_new_621": 1.0702175268028944,
+      "ratio_new_over_old": 0.6691394631213774,
+      "old_tokens": 24189.0,
+      "new_tokens": 29356,
+      "baseline_w_new": 7.85062,
+      "board_j": 37286.06366078014,
+      "dyn_j": 31417.30571682577
+    }
+  ]
+}

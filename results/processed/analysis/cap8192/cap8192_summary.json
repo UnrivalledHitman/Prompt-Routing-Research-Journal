@@ -1,0 +1,9 @@
+{
+  "n_base_rows": 9600,
+  "n_base_capped": 918,
+  "n_rerun_grades_merged": 918,
+  "n_rerun_energy_merged": 918,
+  "coverage_of_capped": 1.0,
+  "is_complete_918": true,
+  "n_prompts": 1200
+}

@@ -273,6 +273,8 @@ def run_program(program: str, timeout_s: float = CODE_TIMEOUT_S) -> tuple[bool, 
                 cwd=tmp,
                 capture_output=True,
                 text=True,
+                encoding="utf-8",
+                errors="replace",
                 timeout=timeout_s,
                 stdin=subprocess.DEVNULL,
             )
@@ -280,7 +282,7 @@ def run_program(program: str, timeout_s: float = CODE_TIMEOUT_S) -> tuple[bool, 
             return False, "timeout"
     if result.returncode == 0:
         return True, "passed"
-    lines = [line for line in result.stderr.strip().splitlines() if line.strip()]
+    lines = [line for line in (result.stderr or "").strip().splitlines() if line.strip()]
     match = ERROR_TYPE.match(lines[-1]) if lines else None
     return False, match.group(1) if match else f"exit_{result.returncode}"
 

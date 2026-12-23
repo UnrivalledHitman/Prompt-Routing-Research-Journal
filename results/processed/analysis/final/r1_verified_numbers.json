@@ -1,0 +1,51 @@
+{
+  "mean_servable_cstar_j": 190.6278072315422,
+  "mean_unservable_c8_j": 5682.720499465772,
+  "servable_fraction": 0.9275,
+  "unservable_fraction": 0.0725,
+  "P3_relative_tax_excess": 12.9605,
+  "P3_total_energy_ratio_servable": 13.9605,
+  "P1_relative_tax_excess": 0.888519,
+  "P1_total_energy_ratio_servable": 1.888519,
+  "r1_q1_3way_example": {
+    "oracle": {
+      "cost_per_solved_j": 634.83,
+      "tax_j": 0.0,
+      "esc_j": 0.0,
+      "stk_j": 0.0
+    },
+    "P1_escalation_dominated": {
+      "cost_per_solved_j": 945.67,
+      "tax_j": 169.376,
+      "esc_j": 119.853,
+      "stk_j": 49.5229,
+      "esc_share": 0.7076150103910825
+    },
+    "P2_escalation_heavy": {
+      "cost_per_solved_j": 2970.65,
+      "tax_j": 1651.69,
+      "esc_j": 933.259,
+      "stk_j": 718.432,
+      "esc_share": 0.5650327846024374
+    },
+    "P4_skewed_c8_stickiness_dominated": {
+      "cost_per_solved_j": 2503.94,
+      "tax_j": 1581.77,
+      "esc_j": 135.873,
+      "stk_j": 1445.89,
+      "stk_share": 0.9140962339657474
+    }
+  },
+  "r1_q5_illustrative_tfidf_vs_p1": {
+    "solved_diff_pp": 7.11672,
+    "solved_diff_ci_pp": [
+      4.172499999999999,
+      9.7303
+    ],
+    "cost_per_solved_ratio": 1.76485,
+    "cost_per_solved_ratio_ci": [
+      1.49538,
+      2.15949
+    ]
+  }
+}
