@@ -4,9 +4,8 @@ Experimental harness, energy telemetry, routing baselines, and analysis code
 for **Scale Before You Think: Energy Costs of Manual Model and Reasoning-Mode
 Selection in Tiered LLM Services**.
 
-This `main` branch contains the codebase, configurations, processed analysis
-outputs, and unit tests. Journal-specific LaTeX manuscript sources live on
-dedicated branches (such as `paper/jpdc` and `paper/fgcs`).
+This repository contains the codebase, configurations, processed analysis
+outputs, and unit tests.
 
 ## Requirements
 
